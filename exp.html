@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three Column Layout</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f9;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 50px auto;
+        }
+
+        .section {
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            flex: 1;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .section h2 {
+            margin-top: 0;
+            color: #333;
+            font-size: 24px;
+        }
+
+        .section img {
+            width: 100%;
+            max-width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Left Side: Student -->
+        <div class="section">
+            <h2>Student</h2>
+            <img src="https://img.magnific.com/premium-vector/student-with-backpack-book-that-says-boy_1147637-1782.jpg?semt=ais_hybrid&w=740&q=80" alt="Student Photo">
+        </div>
+
+        <!-- Center: Family -->
+        <div class="section">
+
+            <h2>Family</h2>
+            <img src="https://i0.wp.com/therecruitermom.com/wp-content/uploads/2024/08/9E953704-825F-4CEE-AEF8-37E829AE2EA3.jpeg?fit=800%2C1200&ssl=1" alt="Family Photo">
+        </div>
+
+        <!-- Right Side: Sports Person -->
+        <div class="section">
+            <h2>Sports Person</h2>
+            <img src="https://en.wikipedia.org/wiki/Virat_Kohli" alt="Sports Person Photo">
+        </div>
+    </div>
+
+</body>
+</html>
