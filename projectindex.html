@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEXAKART | College project demo</title>
+  <link rel="stylesheet" href="projectstyle.css">
+</head>
+<body id="top">
+  <!-- Header: logo, location, search, account links -->
+  <header>
+    <a class="logo" href="#home">Shop<span>Kart</span></a>
+    <p class="location">Deliver to<br><strong>New Delhi 110001</strong></p>
+    <form class="search" action="#search-note">
+      <select aria-label="Category"><option>All</option><option>Mobiles</option><option>Electronics</option><option>Fashion</option><option>Home &amp; Kitchen</option><option>Books</option></select>
+      <input type="search" name="q" placeholder="Search ShopKart" aria-label="Search" required>
+      <button class="btn">Search</button>
+    </form>
+    <a href="#login">Hello, sign in<br><strong>Account</strong></a>
+    <a href="#confirmation">Your<br><strong>Orders</strong></a>
+    <a href="#cart" class="cart-link" aria-label="Cart, 3 items">🛒 Cart <span class="count">3</span></a>
+  </header>
+
+  <!-- Secondary menu -->
+  <nav class="menu-bar" aria-label="Departments">
+      <a href="#menu">☰ All</a>
+      <a href="#deals">Today’s Deals</a>
+      <a href="#mobiles">Mobiles</a>
+      <a href="#electronics">Electronics</a>
+      <a href="#fashion">Fashion</a>
+      <a href="#kitchen">Home &amp; Kitchen</a>
+      <a href="#books">Books</a>
+  </nav>
+
+  <!-- Side menu, slides in when it is the :target -->
+  <nav class="drawer" id="menu" aria-label="All departments">
+      <a href="#home" class="close">✕ Close</a>
+      <a href="#deals">Today’s Deals</a>
+      <a href="#mobiles">Mobiles</a>
+      <a href="#electronics">Electronics</a>
+      <a href="#fashion">Fashion</a>
+      <a href="#kitchen">Home &amp; Kitchen</a>
+      <a href="#books">Books</a>
+      <a href="#login">Your account</a>
+      <a href="#cart">Your cart</a>
+  </nav>
+  <a class="overlay" href="#home" aria-label="Close menu"></a>
+
+  <main>
+    <p class="note" id="search-note">Search is not functional in this static demo. Browse the departments below.</p>
+    <!-- 1. Home -->
+    <section class="view" id="home">
+      <!-- Offer slider: hidden radio buttons decide which slide shows -->
+      <div class="slider" id="deals">
+        <input type="radio" name="slide" id="s1" aria-label="Offer 1" checked>
+        <input type="radio" name="slide" id="s2" aria-label="Offer 2">
+        <input type="radio" name="slide" id="s3" aria-label="Offer 3">
+        <div class="track">
+          <div class="slide slide1"><h2>Big savings on phones</h2><p>Up to 21% off</p><a class="btn" href="#mobiles">Shop now</a></div>
+          <div class="slide slide2"><h2>Sound for less</h2><p>Headphones from ₹1,999</p><a class="btn" href="#electronics">Shop now</a></div>
+          <div class="slide slide3"><h2>Reading week</h2><p>Books from ₹249</p><a class="btn" href="#books">Shop now</a></div>
+        </div>
+        <div class="dots"><label for="s1">1</label><label for="s2">2</label><label for="s3">3</label></div>
+      </div>
+      <!-- Category cards -->
+      <div class="grid categories">
+        <a class="card" href="#mobiles"><h3>Mobiles</h3><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22180%22%20viewBox%3D%220%200%20300%20180%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22300%22%20height%3D%22180%22%20rx%3D%220%22%20fill%3D%22%23e8edf5%22/%3E%3Cg%20transform%3D%22translate%2870.8%2010.799999999999997%29%20scale%281.584%29%22%3E%3Crect%20x%3D%2230%22%20y%3D%228%22%20width%3D%2240%22%20height%3D%2284%22%20rx%3D%228%22%20fill%3D%22%2314213d%22/%3E%3Crect%20x%3D%2233%22%20y%3D%2214%22%20width%3D%2234%22%20height%3D%2270%22%20rx%3D%224%22%20fill%3D%22%233a86ff%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2211%22%20r%3D%221.5%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M33%2070%20Q50%2048%2067%2062%20V84%20H33Z%22%20fill%3D%22%23ffd23f%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E" alt="Mobiles category" width="300" height="180"></a>
+        <a class="card" href="#electronics"><h3>Electronics</h3><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22180%22%20viewBox%3D%220%200%20300%20180%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22300%22%20height%3D%22180%22%20rx%3D%220%22%20fill%3D%22%23e8edf5%22/%3E%3Cg%20transform%3D%22translate%2870.8%2010.799999999999997%29%20scale%281.584%29%22%3E%3Cpath%20d%3D%22M20%2062%20V48%20C20%208%2080%208%2080%2048%20V62%22%20fill%3D%22none%22%20stroke%3D%22%2314213d%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%2213%22%20y%3D%2252%22%20width%3D%2220%22%20height%3D%2234%22%20rx%3D%229%22%20fill%3D%22%23ff9f1c%22/%3E%3Crect%20x%3D%2267%22%20y%3D%2252%22%20width%3D%2220%22%20height%3D%2234%22%20rx%3D%229%22%20fill%3D%22%23ff9f1c%22/%3E%3C/g%3E%3C/svg%3E" alt="Electronics category" width="300" height="180"></a>
+        <a class="card" href="#fashion"><h3>Fashion</h3><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22180%22%20viewBox%3D%220%200%20300%20180%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22300%22%20height%3D%22180%22%20rx%3D%220%22%20fill%3D%22%23e8edf5%22/%3E%3Cg%20transform%3D%22translate%2870.8%2010.799999999999997%29%20scale%281.584%29%22%3E%3Cpath%20d%3D%22M34%2012%20L12%2028%20L20%2045%20L30%2039%20V90%20H70%20V39%20L80%2045%20L88%2028%20L66%2012%20L50%2024Z%22%20fill%3D%22%233a86ff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M34%2012%20L50%2024%20L66%2012%22%20fill%3D%22none%22%20stroke%3D%22%2314213d%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M50%2026%20V88%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E" alt="Fashion category" width="300" height="180"></a>
+        <a class="card" href="#kitchen"><h3>Home &amp; Kitchen</h3><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22180%22%20viewBox%3D%220%200%20300%20180%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22300%22%20height%3D%22180%22%20rx%3D%220%22%20fill%3D%22%23e8edf5%22/%3E%3Cg%20transform%3D%22translate%2870.8%2010.799999999999997%29%20scale%281.584%29%22%3E%3Crect%20x%3D%2230%22%20y%3D%228%22%20width%3D%2240%22%20height%3D%226%22%20rx%3D%223%22%20fill%3D%22%2314213d%22/%3E%3Cpath%20d%3D%22M32%2014%20H68%20L62%2054%20H38Z%22%20fill%3D%22%238ecae6%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M26%2092%20L34%2054%20H66%20L74%2092Z%22%20fill%3D%22%236b2d5c%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2274%22%20r%3D%228%22%20fill%3D%22%23ffd23f%22/%3E%3C/g%3E%3C/svg%3E" alt="Home & Kitchen category" width="300" height="180"></a>
+        <a class="card" href="#books"><h3>Books</h3><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22180%22%20viewBox%3D%220%200%20300%20180%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22300%22%20height%3D%22180%22%20rx%3D%220%22%20fill%3D%22%23e8edf5%22/%3E%3Cg%20transform%3D%22translate%2870.8%2010.799999999999997%29%20scale%281.584%29%22%3E%3Crect%20x%3D%2224%22%20y%3D%2210%22%20width%3D%2254%22%20height%3D%2280%22%20rx%3D%223%22%20fill%3D%22%2314213d%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2210%22%20width%3D%223%22%20height%3D%2280%22%20rx%3D%220%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2224%22%20width%3D%2230%22%20height%3D%226%22%20rx%3D%223%22%20fill%3D%22%23ffd23f%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2236%22%20width%3D%2222%22%20height%3D%224%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2255%22%20cy%3D%2265%22%20r%3D%2211%22%20fill%3D%22%23ff9f1c%22/%3E%3C/g%3E%3C/svg%3E" alt="Books category" width="300" height="180"></a>
+      </div>
+      <section class="shelf" id="mobiles">
+        <h2>Mobiles</h2>
+        <div class="grid">
+          <article class="product">
+            <a href="#product"><img src="Nova X5 5G phone.jpg" alt="Nova X5 5G phone" width="300" height="240"></a>
+            <h3><a href="#product">Nova X5 5G phone (view details)</a></h3>
+            <p class="stars" aria-label="4 out of 5 stars">★★★★☆</p>
+            <p><strong class="price">₹14,999</strong> <del>₹18,999</del> <span class="off">21% off</span></p>
+            <a class="btn" href="#cart">Add to Cart</a>
+          </article>
+          <article class="product">
+            <img src="Nova Lite phone.jpg" alt="Nova Lite phone" width="300" height="240">
+            <h3>Nova Lite phone</h3>
+            <p class="stars" aria-label="4 out of 5 stars">★★★★☆</p>
+            <p><strong class="price">₹8,499</strong> <del>₹10,999</del> <span class="off">23% off</span></p>
+            <a class="btn" href="#cart">Add to Cart</a>
+          </article>
+          <article class="product">
+            <img src="Pulse Pro phone.jpg" alt="Pulse Pro phone" width="300" height="240">
+            <h3>Pulse Pro phone</h3>
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <p><strong class="price">₹24,999</strong> <del>₹29,999</del> <span class="off">17% off</span></p>
+            <a class="btn" href="#cart">Add to Cart</a>
+          </article>
+        </div>
+      </section>
+      <section class="shelf" id="electronics">
+        <h2>Electronics</h2>
+        <div class="grid">
+          <article class="product">
+            <img src="headphone.jpg" alt="BassBeat headphones" width="300" height="240">
+            <h3>BassBeat headphones</h3>
+            <p class="stars" aria-label="4 out of 5 stars">★★★★☆</p>
+            <p><strong class="price">₹1,999</strong> <del>₹3,999</del> <span class="off">50% off</span></p>
+            <a class="btn" href="#cart">Add to Cart</a>
+          </article>
+          <article class="product">
+            <img src="smartwatch.jpg" alt="FitTrack smartwatch" width="300" height="240">
+            <h3>FitTrack smartwatch</h3>
+            <p class="stars" aria-label="3 out of 5 stars">★★★☆☆</p>
+            <p><strong class="price">₹2,499</strong> <del>₹4,999</del> <span class="off">50% off</span></p>
+            <a class="btn" href="#cart">Add to Cart</a>
+          </article>
+          <article class="product">
+            <img src="speaker.jpg" alt="BoomMini speaker" width="300" height="240">
+            <h3>BoomMini speaker</h3>
+            <p class="stars" aria-label="4 out of 5 stars">★★★★☆</p>
+            <p><strong class="price">₹1,299</strong> <del>₹2,199</del> <span class="off">41% off</span></p>
+            <a class="btn" href="#cart">Add to Cart</a>
+          </article>
+        </div>
+      </section>
+      <section class="shelf" id="fashion">
+        <h2>Fashion</h2>
+        <div class="grid">
+          <article class="product">
+            <img src="T SHIRT.webp" alt="Casual T-shirt" width="300" height="240">
+            <h3>Casual T-shirt</h3>
+            <p class="stars" aria-label="4 out of 5 stars">★★★★☆</p>
+            <p><strong class="price">₹699</strong> <del>₹1,299</del> <span class="off">46% off</span></p>
+            <a class="btn" href="#cart">Add to Cart</a>
+          </article>
+          <article class="product">
+            <img src="sneakers.webp" alt="Everyday sneakers" width="300" height="240">
+            <h3>Everyday sneakers</h3>
+            <p class="stars" aria-label="4 out of 5 stars">★★★★☆</p>
+            <p><strong class="price">₹1,499</strong> <del>₹2,499</del> <span class="off">40% off</span></p>
+            <a class="btn" href="#cart">Add to Cart</a>
+          </article>
+          <article class="product">
+            <img src="canvas bag pack.jpg" alt="canvasbackpack" width="300" height="240">
+            <h3>Canvas backpack</h3>
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <p><strong class="price">₹899</strong> <del>₹1,599</del> <span class="off">44% off</span></p>
+            <a class="btn" href="#cart">Add to Cart</a>
+          </article>
+        </div>
+      </section>
+      <section class="shelf" id="kitchen">
+        <h2>Home &amp; Kitchen</h2>
+        <div class="grid">
+          <article class="product">
+            <img src="mixer grinder.jpg" alt="750W mixer grinder" width="300" height="240">
+            <h3>750W mixer grinder</h3>
+            <p class="stars" aria-label="4 out of 5 stars">★★★★☆</p>
+            <p><strong class="price">₹2,899</strong> <del>₹4,200</del> <span class="off">31% off</span></p>
+            <a class="btn" href="#cart">Add to Cart</a>
+          </article>
+          <article class="product">
+            <img src="bottle.jpg" alt="Steel bottle set" width="300" height="240">
+            <h3>Steel bottle set</h3>
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <p><strong class="price">₹549</strong> <del>₹899</del> <span class="off">39% off</span></p>
+            <a class="btn" href="#cart">Add to Cart</a>
+          </article>
+          <article class="product">
+            <img src="nonstick pan.jpg" alt="Non-stick pan" width="300" height="240">
+            <h3>Non-stick pan</h3>
+            <p class="stars" aria-label="3 out of 5 stars">★★★☆☆</p>
+            <p><strong class="price">₹799</strong> <del>₹1,350</del> <span class="off">41% off</span></p>
+            <a class="btn" href="#cart">Add to Cart</a>
+          </article>
+        </div>
+      </section>
+      <section class="shelf" id="books">
+        <h2>Books</h2>
+        <div class="grid">
+          <article class="product">
+            <img src="html book.avif" alt="Learn HTML and CSS" width="300" height="240">
+            <h3>Learn HTML and CSS</h3>
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <p><strong class="price">₹349</strong> <del>₹499</del> <span class="off">30% off</span></p>
+            <a class="btn" href="#cart">Add to Cart</a>
+          </article>
+          <article class="product">
+            <img src="c++ book.jpg" alt="Data Structures guide" width="300" height="240">
+            <h3>Data Structures guide</h3>
+            <p class="stars" aria-label="4 out of 5 stars">★★★★☆</p>
+            <p><strong class="price">₹429</strong> <del>₹650</del> <span class="off">34% off</span></p>
+            <a class="btn" href="#cart">Add to Cart</a>
+          </article>
+          <article class="product">
+            <img src="the quiet river novel.jpg" alt="The Quiet River novel" width="300" height="240">
+            <h3>The Quiet River novel</h3>
+            <p class="stars" aria-label="4 out of 5 stars">★★★★☆</p>
+            <p><strong class="price">₹249</strong> <del>₹399</del> <span class="off">38% off</span></p>
+            <a class="btn" href="#cart">Add to Cart</a>
+          </article>
+        </div>
+      </section>
+
+    </section>
+    <!-- 2. Product details -->
+    <section class="view" id="product">
+      <div class="card detail">
+        <!-- Image gallery: the checked radio chooses the big image -->
+        <div class="gallery">
+          <input type="radio" name="pic" id="g1" aria-label="Front view" checked>
+          <input type="radio" name="pic" id="g2" aria-label="Back view">
+          <input type="radio" name="pic" id="g3" aria-label="Side view">
+          <div class="big big1"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22500%22%20height%3D%22500%22%20viewBox%3D%220%200%20500%20500%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22500%22%20height%3D%22500%22%20rx%3D%220%22%20fill%3D%22%23e8edf5%22/%3E%3Cg%20transform%3D%22translate%2829.99999999999997%2029.99999999999997%29%20scale%284.4%29%22%3E%3Crect%20x%3D%2230%22%20y%3D%228%22%20width%3D%2240%22%20height%3D%2284%22%20rx%3D%228%22%20fill%3D%22%2314213d%22/%3E%3Crect%20x%3D%2233%22%20y%3D%2214%22%20width%3D%2234%22%20height%3D%2270%22%20rx%3D%224%22%20fill%3D%22%233a86ff%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2211%22%20r%3D%221.5%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M33%2070%20Q50%2048%2067%2062%20V84%20H33Z%22%20fill%3D%22%23ffd23f%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E" alt="Nova X5 phone, front view" width="500" height="500"></div>
+          <div class="big big2"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22500%22%20height%3D%22500%22%20viewBox%3D%220%200%20500%20500%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22500%22%20height%3D%22500%22%20rx%3D%220%22%20fill%3D%22%23e8edf5%22/%3E%3Cg%20transform%3D%22translate%2829.99999999999997%2029.99999999999997%29%20scale%284.4%29%22%3E%3Crect%20x%3D%2230%22%20y%3D%228%22%20width%3D%2240%22%20height%3D%2284%22%20rx%3D%228%22%20fill%3D%22%230f5e5a%22/%3E%3Crect%20x%3D%2235%22%20y%3D%2213%22%20width%3D%2216%22%20height%3D%2226%22%20rx%3D%226%22%20fill%3D%22%2314213d%22/%3E%3Ccircle%20cx%3D%2243%22%20cy%3D%2220%22%20r%3D%225%22%20fill%3D%22%238ecae6%22/%3E%3Ccircle%20cx%3D%2243%22%20cy%3D%2232%22%20r%3D%225%22%20fill%3D%22%238ecae6%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2260%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3C/g%3E%3C/svg%3E" alt="Nova X5 phone, back view" width="500" height="500"></div>
+          <div class="big big3"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22500%22%20height%3D%22500%22%20viewBox%3D%220%200%20500%20500%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22500%22%20height%3D%22500%22%20rx%3D%220%22%20fill%3D%22%23e8edf5%22/%3E%3Cg%20transform%3D%22translate%2829.99999999999997%2029.99999999999997%29%20scale%284.4%29%22%3E%3Crect%20x%3D%2244%22%20y%3D%228%22%20width%3D%2212%22%20height%3D%2284%22%20rx%3D%226%22%20fill%3D%22%2314213d%22/%3E%3Crect%20x%3D%2256%22%20y%3D%2226%22%20width%3D%223%22%20height%3D%2214%22%20rx%3D%221%22%20fill%3D%22%23ff9f1c%22/%3E%3Crect%20x%3D%2256%22%20y%3D%2244%22%20width%3D%223%22%20height%3D%228%22%20rx%3D%221%22%20fill%3D%22%23ff9f1c%22/%3E%3C/g%3E%3C/svg%3E" alt="Nova X5 phone, side view" width="500" height="500"></div>
+          <div class="thumbs"><label for="g1">Front</label><label for="g2">Back</label><label for="g3">Side</label></div>
+        </div>
+        <article>
+          <h1>Nova X5 5G phone (8 GB, 128 GB)</h1>
+          <p class="stars" aria-label="4 out of 5 stars">★★★★☆</p>
+          <p><strong class="price">₹14,999</strong> <del>₹18,999</del> <span class="off">21% off</span></p>
+          <p>A 5G phone with a smooth display, a 50 MP camera and a battery that lasts the day.</p>
+          <table>
+            <caption>Specifications</caption>
+            <tr><th scope="row">Display</th><td>6.6 inch, 120 Hz</td></tr>
+            <tr><th scope="row">Camera</th><td>50 MP rear, 16 MP front</td></tr>
+            <tr><th scope="row">Battery</th><td>5000 mAh</td></tr>
+            <tr><th scope="row">Warranty</th><td>1 year</td></tr>
+          </table>
+          <form action="#cart">
+            <label for="qty">Quantity</label>
+            <input type="number" id="qty" min="1" max="5" value="1" required>
+            <button class="btn">Add to Cart</button>
+            <button class="btn alt" formaction="#checkout">Buy Now</button>
+          </form>
+        </article>
+      </div>
+    </section>
+    <!-- 3. Cart -->
+    <section class="view" id="cart">
+      <h1>Shopping Cart</h1>
+      <p class="note">Demo cart: these are sample items. Changing a quantity or adding a product does not update the totals.</p>
+      <div class="split">
+        <div class="card">
+          <article class="item">
+            <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%220%22%20fill%3D%22%23e8edf5%22/%3E%3Cg%20transform%3D%22translate%287.199999999999996%207.199999999999996%29%20scale%281.056%29%22%3E%3Crect%20x%3D%2230%22%20y%3D%228%22%20width%3D%2240%22%20height%3D%2284%22%20rx%3D%228%22%20fill%3D%22%2314213d%22/%3E%3Crect%20x%3D%2233%22%20y%3D%2214%22%20width%3D%2234%22%20height%3D%2270%22%20rx%3D%224%22%20fill%3D%22%233a86ff%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2211%22%20r%3D%221.5%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M33%2070%20Q50%2048%2067%2062%20V84%20H33Z%22%20fill%3D%22%23ffd23f%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E" alt="Nova X5 5G phone" width="120" height="120">
+            <div><h3>Nova X5 5G phone</h3><p class="price">₹14,999</p>
+              <label>Quantity <select><option>1</option><option>2</option><option>3</option></select></label></div>
+          </article>
+          <article class="item">
+            <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%220%22%20fill%3D%22%23e8edf5%22/%3E%3Cg%20transform%3D%22translate%287.199999999999996%207.199999999999996%29%20scale%281.056%29%22%3E%3Cpath%20d%3D%22M20%2062%20V48%20C20%208%2080%208%2080%2048%20V62%22%20fill%3D%22none%22%20stroke%3D%22%2314213d%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%2213%22%20y%3D%2252%22%20width%3D%2220%22%20height%3D%2234%22%20rx%3D%229%22%20fill%3D%22%23ff9f1c%22/%3E%3Crect%20x%3D%2267%22%20y%3D%2252%22%20width%3D%2220%22%20height%3D%2234%22%20rx%3D%229%22%20fill%3D%22%23ff9f1c%22/%3E%3C/g%3E%3C/svg%3E" alt="BassBeat headphones" width="120" height="120">
+            <div><h3>BassBeat headphones</h3><p class="price">₹1,999</p>
+              <label>Quantity <select><option>1</option><option>2</option><option>3</option></select></label></div>
+          </article>
+          <article class="item">
+            <img src="html book.avif" alt="Learn HTML and CSS" width="120" height="120">
+
+            <div><h3>Learn HTML and CSS</h3><p class="price">₹349</p>
+              <label>Quantity <select><option>1</option><option>2</option><option>3</option></select></label></div>
+          </article>
+        </div>
+        <aside class="card">
+          <h2>Price summary</h2>
+          <dl><dt>MRP (3 items)</dt><dd>₹23,497</dd><dt>Discount</dt><dd class="off">−₹6,150</dd><dt>Delivery</dt><dd>Free</dd><dt><strong>Total</strong></dt><dd><strong>₹17,347</strong></dd></dl>
+          <a class="btn" href="#checkout">Proceed to Checkout</a>
+        </aside>
+      </div>
+    </section>
+    <!-- 4. Login / Sign up -->
+    <section class="view" id="login">
+      <div class="card auth">
+        <input type="radio" name="auth" id="tab-in" checked><label for="tab-in">Login</label>
+        <input type="radio" name="auth" id="tab-up"><label for="tab-up">Sign Up</label>
+        <form class="in" action="#login-done">
+        <label for="le">Email</label>
+        <input id="le" type="email" required>
+        <label for="lp">Password (at least 8 characters)</label>
+        <input id="lp" type="password" minlength="8" required>
+        <button class="btn">Login</button>
+        </form>
+        <form class="up" action="#signup-done">
+        <label for="sn">Full name</label>
+        <input id="sn" type="text" minlength="3" required>
+        <label for="se">Email</label>
+        <input id="se" type="email" required>
+        <label for="sm">Mobile number</label>
+        <input id="sm" type="tel" pattern="[6-9][0-9]{9}" title="10 digits, starting with 6 to 9" required>
+        <label for="sp">Password (at least 8 characters)</label>
+        <input id="sp" type="password" minlength="8" required>
+        <button class="btn">Create account</button>
+        </form>
+        <p class="msg" id="login-done">Form is valid. This is a demo, so you are not really logged in.</p>
+        <p class="msg" id="signup-done">Form is valid. This is a demo, so no account was created.</p>
+      </div>
+    </section>
+    <!-- 5. Checkout -->
+    <section class="view" id="checkout">
+      <h1>Checkout</h1>
+      <p class="note">Demo only: do not enter real payment details.</p>
+      <div class="split">
+        <form class="card" action="#confirmation">
+        <h2>Delivery address</h2>
+        <label for="cn">Full name</label>
+        <input id="cn" type="text" minlength="3" required>
+        <label for="cm">Mobile number</label>
+        <input id="cm" type="tel" pattern="[6-9][0-9]{9}" title="10 digits, starting with 6 to 9" required>
+        <label for="ad">Address</label>
+        <textarea id="ad" rows="3" minlength="10" required></textarea>
+        <label for="ci">City</label>
+        <input id="ci" type="text" required>
+        <label for="pin">PIN code</label>
+        <input id="pin" type="text" inputmode="numeric" pattern="[1-9][0-9]{5}" title="6-digit PIN code" required>
+        <fieldset>
+          <legend>Payment method</legend>
+          <input type="radio" name="pay" id="upi" required><label for="upi">UPI</label>
+          <input type="radio" name="pay" id="cardpay"><label for="cardpay">Card</label>
+          <input type="radio" name="pay" id="cod"><label for="cod">Cash on delivery</label>
+          <div class="pay-upi">
+        <label for="ui">UPI ID (optional in demo)</label>
+        <input id="ui" type="text" pattern="[A-Za-z0-9._\-]+@[A-Za-z]+" title="Like name@bank">
+          </div>
+          <div class="pay-card">
+        <label for="cc">Card number (optional in demo)</label>
+        <input id="cc" type="text" inputmode="numeric" pattern="[0-9]{16}" title="16 digits">
+        <label for="ex">Expiry</label>
+        <input id="ex" type="month">
+          </div>
+        </fieldset>
+        <button class="btn">Place order</button>
+        </form>
+        <aside class="card">
+          <h2>Price summary</h2>
+          <dl><dt>MRP (3 items)</dt><dd>₹23,497</dd><dt>Discount</dt><dd class="off">−₹6,150</dd><dt>Delivery</dt><dd>Free</dd><dt><strong>Total</strong></dt><dd><strong>₹17,347</strong></dd></dl>
+        </aside>
+      </div>
+    </section>
+    <!-- 6. Order confirmation -->
+    <section class="view" id="confirmation">
+      <div class="card center">
+        <h1>Order confirmed</h1>
+        <p>Sample order <strong>SK-2027-00142</strong> for ₹17,347.</p>
+        <p class="note">This is a demo. No order was placed and no money was taken.</p>
+        <a class="btn" href="#home">Continue shopping</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <a class="to-top" href="#top">Back to top</a>
+    <div class="columns">
+      <div><h4>Shop</h4><a href="#mobiles">Mobiles</a><a href="#fashion">Fashion</a><a href="#books">Books</a></div>
+      <div><h4>Your account</h4><a href="#login">Sign in</a><a href="#confirmation">Orders</a><a href="#cart">Cart</a></div>
+      <div id="about"><h4>About</h4><a href="#about">About this project</a><p>A static college demo built with HTML and CSS.</p></div>
+    </div>
+  </footer>
+  <small>BY  ADITYA KUMAR</small>
+</body>
+</html>
